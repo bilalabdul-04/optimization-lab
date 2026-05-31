@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Gurobi
+*.lp
+*.sol
+gurobi.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Lab-specific temp files
+pdf_content.txt
+generate_*.py
+Lab2_Report.docx
+Lab2_Submission.zip
